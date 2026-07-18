@@ -112,7 +112,7 @@ class _HeroLeft extends StatelessWidget {
         ),
         const SizedBox(height: 16),
         Text(
-          'Proactive Flutter developer with 4+ months hands-on experience building cross-platform mobile apps — from real-time ride-hailing ecosystems to clean, responsive UIs that real users love.',
+          'Proactive Flutter developer with hands-on experience building cross-platform mobile apps — from offline-first billing & ledger systems to real-time ride-hailing ecosystems and clean, responsive UIs that real users love.',
           style: GoogleFonts.inter(
             fontSize: 16,
             height: 1.6,
@@ -148,8 +148,8 @@ class _StatsRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final stats = const [
-      ('4+', 'Months Experience'),
-      ('4', 'Projects Built'),
+      ('6+', 'Months Experience'),
+      ('5', 'Projects Built'),
       ('1', 'Internship'),
     ];
 

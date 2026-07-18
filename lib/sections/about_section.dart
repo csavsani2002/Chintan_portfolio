@@ -185,7 +185,7 @@ class _AboutCopy extends StatelessWidget {
         ),
         const SizedBox(height: 16),
         Text(
-          "I'm a proactive Flutter developer with an internship at Brands.Live (Ahmedabad) and hands-on experience at Nexon Software Solutions (Rajkot). I specialise in cross-platform mobile development, real-time location services, and production-grade ride-hailing ecosystems.",
+          "I'm a proactive Flutter developer currently at Sunray DataLinlk Pvt. Ltd., with prior experience at Nexon Software Solutions (Rajkot) and an internship at Brands.Live (Ahmedabad). I specialise in cross-platform mobile development, offline-first apps, real-time location services, and production-grade business & mobility ecosystems.",
           style: GoogleFonts.inter(
             fontSize: 16,
             height: 1.6,
@@ -232,7 +232,7 @@ class _StatCardsGrid extends StatelessWidget {
     final width = MediaQuery.sizeOf(context).width;
     final crossAxisCount = width < 600 ? 2 : 4;
     final stats = const [
-      ('4', 'Projects Built'),
+      ('5', 'Projects Built'),
       ('1', 'Internship'),
       ('MCA', 'Noble University'),
       ('40%', 'ETA Bug Reduction'),

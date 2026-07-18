@@ -94,14 +94,30 @@ class PortfolioData {
     'Firebase FCM',
     'CI/CD',
     'Flutter Flavors',
+    'Provider',
+    'SQLite',
   ];
 
   static const List<ExperienceEntry> experience = [
     ExperienceEntry(
-      title: 'Junior Flutter Developer',
-      date: 'Feb 2026 – Present',
-      company: 'Nexon Software Solutions Pvt. Ltd. · Rajkot, Gujarat',
+      title: 'Flutter Developer',
+      date: 'Apr 2026 – Present',
+      company: 'Sunray DataLinlk Pvt. Ltd.',
       isCurrent: true,
+      intro:
+          'Building cross-platform Flutter applications for business and data-driven products at Sunray DataLinlk.',
+      bullets: [
+        'Develop and maintain production Flutter apps across Android, iOS, and web targets.',
+        'Implement clean architecture with Provider state management and offline-capable local storage.',
+        'Collaborate on feature delivery, code reviews, and sprint-based Agile workflows.',
+        'Integrate Firebase services, REST APIs, and responsive Material UI for real-world business use cases.',
+      ],
+      tags: ['Flutter', 'Dart', 'Provider', 'Firebase', 'SQLite', 'REST APIs'],
+    ),
+    ExperienceEntry(
+      title: 'Junior Developer',
+      date: 'Feb 2026 – Apr 2026',
+      company: 'Nexon Software Solutions Pvt. Ltd. · Rajkot, Gujarat',
       intro:
           'Nexon builds white-label mobility and logistics platforms. Flagship products include PayGo (ride-hailing & parcel delivery super-app) and TaxiPlus / Slay (branded variants for regional transport operators).',
       bullets: [
@@ -138,6 +154,22 @@ class PortfolioData {
   ];
 
   static const List<ProjectItem> projects = [
+    ProjectItem(
+      emoji: '🧾',
+      badge: 'DEMO READY',
+      title: 'HisabMitra — Billing & Ledger App',
+      description:
+          'Cross-platform Flutter app for Indian shops and SMEs to manage sales, purchases, payments, party ledger, and business reports — offline-first with Firebase Auth and local SQLite. Replaces manual khata with digital vouchers, unified party statements, dashboard analytics, and PDF exports.',
+      tags: [
+        'Flutter',
+        'Provider',
+        'SQLite',
+        'Firebase',
+        'fl_chart',
+        'PDF',
+      ],
+      category: ProjectCategory.personal,
+    ),
     ProjectItem(
       emoji: '🚗',
       badge: 'PRODUCTION',
